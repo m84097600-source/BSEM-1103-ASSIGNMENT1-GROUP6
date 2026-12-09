@@ -69,10 +69,9 @@ A report receives a code such as `VLT-2026-000001`. The counter is restored from
 The terminal displays general safety guidance for reported fallen lines, exposed wires, electrical fires and emergency priority. VOLTRAKA does not contact EDSA or emergency services automatically. Citizens must use official local reporting/emergency channels. Never approach or touch electrical equipment to inspect it.
 
 ## Limitations
-- No authentication: anyone at the computer can select any role/profile. Do not use this prototype as a secure public service.
+- No authentication: 
 - The three field officers are sample profiles; the program is not connected to EDSA staff records.
 - Citizen profiles are matched by name. Two citizens with the same name may share a profile.
 - Community awareness uses only reports entered into this copy of VOLTRAKA; it is not a verified real-time outage feed.
 - Officer performance figures are simple counts, not a formal quality or productivity assessment.
 - JSON files are local files, not a database. There is no multi-computer synchronization or simultaneous-user protection.
-- No automated tests were added, as requested.
