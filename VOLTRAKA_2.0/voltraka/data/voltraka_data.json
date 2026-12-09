@@ -1,0 +1,42 @@
+{
+  "nextCitizenId": 2,
+  "reports": [
+    {
+      "referenceCode": "VLT-2026-000001",
+      "citizenId": "CIT-0001",
+      "citizenName": "Mitchell",
+      "issueType": "damagedPole",
+      "location": {
+        "district": "kenema",
+        "chiefdom": "koids",
+        "community": "brookfields",
+        "street": ""
+      },
+      "description": "faulty or low voltage",
+      "priority": "medium",
+      "submittedAt": "2026-12-09T23:06:44.729122",
+      "status": "submitted",
+      "assignedOfficerId": null,
+      "assignedOfficerName": null,
+      "inspectionRemarks": null,
+      "completionRemarks": null,
+      "severityAssessment": null,
+      "accepted": false,
+      "reinspectionRequested": false,
+      "inspectionChecklist": [],
+      "repairMaterials": [],
+      "officerActivity": [],
+      "reassignmentHistory": [],
+      "updates": [
+        {
+          "date": "2026-12-09T23:06:44.730119",
+          "updatedBy": "VOLTRAKA",
+          "message": "Report submitted by Mitchell."
+        }
+      ]
+    }
+  ],
+  "activityLog": [
+    "[2026-12-09T23:06:44.730631] Report VLT-2026-000001 submitted by Mitchell."
+  ]
+}
